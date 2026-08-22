@@ -1,5 +1,6 @@
 #$ TITLE: Kevin Rates
 #$ FIRMWARE_VERSION: 2025.12
+#$ FIRMWARE_VERSION: 2026.6
 #$ CATEGORY: RATES
 #$ STATUS: COMMUNITY
 #$ KEYWORDS: rates, napfkuchen, custom

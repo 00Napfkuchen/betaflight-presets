@@ -1263,10 +1263,11 @@
     },
     {
       "fullPath": "presets/2025.12/rates/Napf_Rates.txt",
-      "hash": "9bd7564a3e4d139cde42ff9261d495010a92f929e66366d9b3d189dfc98ff3f9",
+      "hash": "49830691fb782c5e0a535d6a20fa06c85a8955b534e39f4934035527ce6640da",
       "title": "Kevin Rates",
       "firmware_version": [
-        "2025.12"
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
